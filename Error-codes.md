@@ -12,4 +12,4 @@ Some important files are missing. Won't happen if you compile from our releases.
 
 # 0x0000007B
 Normal players shouldn't be able to see this error code, it is intended for **developers only!**
-If you see this, make an issue to let us know!> 
+If you see this, make an issue to let us know!
